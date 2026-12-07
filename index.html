@@ -3,13 +3,12 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="GPT、DeepSeek、GitHub 登录与 GitHub Pages 部署学习笔记">
-    <title>学习笔记</title>
+    <meta name="description" content="按主题分类整理的 AI 与 GitHub Pages 学习笔记">
+    <title>总笔记｜分类目录</title>
     <link rel="stylesheet" href="assets/notes.css">
-    <script src="assets/notes.js" defer></script>
   </head>
-  <body data-source="README.md">
-    <a class="skip-link" href="#note-content">跳到正文</a>
+  <body>
+    <a class="skip-link" href="#categories">跳到分类</a>
     <header class="site-header">
       <a class="brand" href="index.html"><span>Apply</span> AI Notes</a>
       <nav class="site-nav" aria-label="主题导航">
@@ -20,37 +19,37 @@
       </nav>
     </header>
 
-    <div class="layout">
-      <aside class="sidebar">
-        <p class="sidebar-label">Contents</p>
-        <nav id="toc" class="toc" aria-label="文章目录">
-          <p>正在生成目录…</p>
-        </nav>
-      </aside>
+    <main class="catalog-layout">
+      <section class="catalog-intro">
+        <p class="eyebrow">Study Notes</p>
+        <h1>总笔记</h1>
+        <p>这里按主题整理学习内容。选择一张分类卡片，即可进入对应的详细笔记。</p>
+      </section>
 
-      <main class="content-column">
-        <section class="topic-grid" aria-label="分类笔记">
-          <a class="topic-card" href="notes/gpt-deepseek.html">
-            <small>AI Models</small>
-            <strong>在 GPT 环境中使用 DeepSeek</strong>
-          </a>
-          <a class="topic-card" href="notes/github-pages.html">
-            <small>Git &amp; Pages</small>
-            <strong>GitHub 登录与网站部署</strong>
-          </a>
-        </section>
-
-        <article class="paper">
-          <div id="note-content" aria-live="polite" aria-busy="true">
-            <p class="loading">正在加载笔记…</p>
+      <section id="categories" class="catalog-grid" aria-label="笔记分类">
+        <a class="catalog-card" href="notes/gpt-deepseek.html">
+          <div>
+            <span class="card-index">01 · AI Models</span>
+            <h2>在 GPT 环境中使用 DeepSeek</h2>
+            <p>理解 ChatGPT、GPT API 与 DeepSeek 的边界，以及通过 OpenAI 兼容接口调用 DeepSeek 的方法。</p>
           </div>
-        </article>
+          <span class="card-link">查看分类笔记 →</span>
+        </a>
 
-        <footer class="page-footer">
-          <span>Markdown 内容源：<a href="README.md">README.md</a></span>
-          <a href="学习笔记.docx" download>下载原始 Word 文档</a>
-        </footer>
-      </main>
-    </div>
+        <a class="catalog-card" href="notes/github-pages.html">
+          <div>
+            <span class="card-index">02 · Git &amp; Pages</span>
+            <h2>GitHub 登录与网站部署</h2>
+            <p>掌握 GitHub 账户登录、命令行授权、仓库推送和 GitHub Pages 发布与排错方法。</p>
+          </div>
+          <span class="card-link">查看分类笔记 →</span>
+        </a>
+      </section>
+
+      <footer class="page-footer">
+        <span>全文索引：<a href="README.md">README.md</a></span>
+        <a href="学习笔记.docx" download>下载原始 Word 文档</a>
+      </footer>
+    </main>
   </body>
 </html>
