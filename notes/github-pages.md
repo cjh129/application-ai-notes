@@ -36,7 +36,7 @@ gh auth status
 推荐至少有一个 `index.html`，作为网站首页。常见结构如下：
 
 ```text
-apply-ai-notes/
+application-ai-notes/
   index.html
   style.css
   script.js
@@ -83,8 +83,8 @@ git push -u origin main
 
 ## 当前项目
 
-- 仓库：[cjh129/apply-ai-notes](https://github.com/cjh129/apply-ai-notes)
-- 网站：[https://cjh129.github.io/apply-ai-notes/](https://cjh129.github.io/apply-ai-notes/)
+- 仓库：[cjh129/application-ai-notes](https://github.com/cjh129/application-ai-notes)
+- 网站：[https://cjh129.github.io/application-ai-notes/](https://cjh129.github.io/application-ai-notes/)
 - 发布来源：`main` 分支根目录（`/`）。
 
 ## 官方参考资料

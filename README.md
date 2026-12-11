@@ -116,7 +116,7 @@ gh auth status
 推荐至少有一个 `index.html`，作为网站首页。常见结构如下：
 
 ```text
-apply-ai-notes/
+application-ai-notes/
   index.html
   style.css
   script.js
@@ -160,10 +160,10 @@ git push -u origin main
 - **构建失败**：打开仓库 Actions 或 Pages 状态查看错误；含符号链接时通常需要 Actions 发布流程。
 - **访问地址打不开**：先等几分钟，再检查 GitHub 网络连接、账户名、仓库名和自定义域名设置。
 
-## 四、当前 apply-ai-notes 项目实例
+## 四、当前 application-ai-notes 项目实例
 
-- GitHub 仓库：[cjh129/apply-ai-notes](https://github.com/cjh129/apply-ai-notes)
-- 公开网站：[https://cjh129.github.io/apply-ai-notes/](https://cjh129.github.io/apply-ai-notes/)
+- GitHub 仓库：[cjh129/application-ai-notes](https://github.com/cjh129/application-ai-notes)
+- 公开网站：[https://cjh129.github.io/application-ai-notes/](https://cjh129.github.io/application-ai-notes/)
 - 发布来源：`main` 分支根目录（`/`）。
 - 本地 Word 文件：`学习笔记.docx`；网站入口：`index.html`。修改 Word 后，需要重新生成 Markdown/HTML 并推送，公开网站才会更新。
 

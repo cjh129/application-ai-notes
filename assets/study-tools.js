@@ -1,11 +1,14 @@
 (() => {
-  const storageKey = "apply-ai-notes-progress-v1";
+  const storageKey = "application-ai-notes-progress-v1";
+  const legacyStorageKey = "apply-ai-notes-progress-v1";
   const noteIds = ["gpt-deepseek", "github-pages"];
   let progress = loadProgress();
 
   function loadProgress() {
     try {
-      const saved = JSON.parse(localStorage.getItem(storageKey) || "{}");
+      const saved = JSON.parse(
+        localStorage.getItem(storageKey) || localStorage.getItem(legacyStorageKey) || "{}"
+      );
       return saved && typeof saved === "object" ? saved : {};
     } catch {
       return {};
