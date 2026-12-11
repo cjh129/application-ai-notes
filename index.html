@@ -3,46 +3,56 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="按主题分类整理的 AI 与 GitHub Pages 学习笔记">
-    <title>总笔记｜分类目录</title>
+    <meta name="description" content="学习笔记总目录入口">
+    <title>总目录｜学习笔记</title>
     <link rel="stylesheet" href="assets/notes.css">
+    <script src="assets/study-tools.js" defer></script>
   </head>
   <body>
-    <a class="skip-link" href="#categories">跳到分类</a>
+    <a class="skip-link" href="#main-directory">跳到总目录</a>
     <header class="site-header">
-      <a class="brand" href="index.html"><span>Apply</span> AI Notes</a>
+      <a class="brand" href="index.html"><span>Application</span> AI Notes</a>
       <nav class="site-nav" aria-label="主题导航">
-        <a href="index.html" aria-current="page">总笔记</a>
-        <a href="notes/gpt-deepseek.html">GPT 与 DeepSeek</a>
-        <a href="notes/github-pages.html">GitHub Pages</a>
+        <a href="index.html" aria-current="page">总目录</a>
         <a href="https://github.com/cjh129/apply-ai-notes">GitHub 仓库</a>
       </nav>
     </header>
 
     <main class="catalog-layout">
-      <section class="catalog-intro">
-        <p class="eyebrow">Study Notes</p>
-        <h1>总笔记</h1>
-        <p>这里按主题整理学习内容。选择一张分类卡片，即可进入对应的详细笔记。</p>
-      </section>
-
-      <section id="categories" class="catalog-grid" aria-label="笔记分类">
-        <a class="catalog-card" href="notes/gpt-deepseek.html">
-          <div>
-            <span class="card-index">01 · AI Models</span>
-            <h2>在 GPT 环境中使用 DeepSeek</h2>
-            <p>理解 ChatGPT、GPT API 与 DeepSeek 的边界，以及通过 OpenAI 兼容接口调用 DeepSeek 的方法。</p>
+      <section id="main-directory" class="catalog-grid catalog-grid--single" aria-label="学习笔记目录">
+        <a class="catalog-card catalog-card--directory" href="notes/index.html" aria-label="进入学习笔记分类目录，共 2 个分类、2 篇笔记">
+          <div class="directory-copy">
+            <span class="card-index">Directory · 总目录</span>
+            <h2>学习笔记分类目录</h2>
+            <p>点击进入后，可以按分类查看已有笔记和每个分类的笔记数量。</p>
           </div>
-          <span class="card-link">查看分类笔记 →</span>
-        </a>
-
-        <a class="catalog-card" href="notes/github-pages.html">
-          <div>
-            <span class="card-index">02 · Git &amp; Pages</span>
-            <h2>GitHub 登录与网站部署</h2>
-            <p>掌握 GitHub 账户登录、命令行授权、仓库推送和 GitHub Pages 发布与排错方法。</p>
+          <div class="directory-overview">
+            <div class="directory-stat">
+              <strong>2</strong>
+              <span>笔记分类</span>
+            </div>
+            <div class="directory-stat">
+              <strong>2</strong>
+              <span>收录笔记</span>
+            </div>
+            <div class="card-progress">
+              <div class="card-progress-copy">
+                <strong data-progress-label>已完成 0 / 2</strong>
+                <span data-progress-hint>尚未开始，点击目录开始学习</span>
+              </div>
+              <div
+                class="progress-track"
+                role="progressbar"
+                aria-label="学习进度"
+                aria-valuemin="0"
+                aria-valuemax="100"
+                aria-valuenow="0"
+              >
+                <span data-progress-bar></span>
+              </div>
+            </div>
+            <span class="card-link">进入目录 →</span>
           </div>
-          <span class="card-link">查看分类笔记 →</span>
         </a>
       </section>
 

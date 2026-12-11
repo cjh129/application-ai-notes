@@ -1,6 +1,7 @@
 const content = document.querySelector("#note-content");
 const toc = document.querySelector("#toc");
 const source = document.body.dataset.source || content?.dataset.source;
+const embeddedSource = document.querySelector("#markdown-source");
 
 function escapeHtml(value) {
   return value
@@ -163,18 +164,29 @@ function buildToc() {
 }
 
 async function loadNotes() {
-  if (!content || !source) return;
+  if (!content || (!source && !embeddedSource)) return;
 
   try {
-    const response = await fetch(source, { cache: "no-cache" });
-    if (!response.ok) throw new Error(`HTTP ${response.status}`);
-    const markdown = await response.text();
+    let markdown = "";
+    if (source) {
+      try {
+        const response = await fetch(source, { cache: "no-cache" });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        markdown = await response.text();
+      } catch (fetchError) {
+        markdown = embeddedSource?.textContent.trim() || "";
+        if (!markdown) throw fetchError;
+      }
+    } else {
+      markdown = embeddedSource?.textContent.trim() || "";
+    }
     content.innerHTML = renderMarkdown(markdown);
     content.classList.add("markdown");
     content.setAttribute("aria-busy", "false");
     const title = content.querySelector("h1")?.textContent;
     if (title) document.title = `${title}｜学习笔记`;
     buildToc();
+    document.dispatchEvent(new CustomEvent("notesrendered"));
   } catch (error) {
     content.innerHTML = `<p class="load-error">笔记加载失败：${escapeHtml(error.message)}</p>`;
     content.setAttribute("aria-busy", "false");
